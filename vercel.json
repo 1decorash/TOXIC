@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "vercel-xhttp-relay",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ],
+  "trailingSlash": false
+}
